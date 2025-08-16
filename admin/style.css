@@ -1,0 +1,9 @@
+
+:root{--brand:#0d6efd}
+body{background:#f8fafc}
+.hero{background:linear-gradient(135deg,rgba(13,110,253,.08),rgba(25,135,84,.06));border-bottom:1px solid #e9ecef}
+.card-shadow{box-shadow:0 10px 28px rgba(0,0,0,.08)}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.gallery-grid img{width:100%;height:180px;object-fit:cover;border-radius:.75rem}
+footer{border-top:1px solid #e9ecef}
+@media print{ nav, footer, .btn, .navbar { display:none !important } }

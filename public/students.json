@@ -1,0 +1,30 @@
+[
+  {
+    "roll": "101",
+    "class": "6",
+    "year": "2025",
+    "exam": "Half-Yearly",
+    "name": "Rahim Uddin",
+    "marks": {
+      "Bangla": 80,
+      "English": 75,
+      "Math": 90,
+      "Science": 85,
+      "ICT": 88
+    }
+  },
+  {
+    "roll": "102",
+    "class": "7",
+    "year": "2025",
+    "exam": "Annual",
+    "name": "Karim Ali",
+    "marks": {
+      "Bangla": 65,
+      "English": 70,
+      "Math": 60,
+      "Science": 72,
+      "ICT": 69
+    }
+  }
+]
